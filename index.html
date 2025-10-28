@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a Professional Canva Mockup for Holiday Reset Bu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+     <link rel="shortcut icon" type="image/x-icon" href="https://getchat.app/assets/img/favicon/android-icon-36x36.png">
+    <link rel="icon" href="assets/images/custom-favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        :root {
+            --primary-green: #386641;
+            --secondary-green: #6A994E;
+            --light-green: #A7C957;
+            --dark-grey: #333;
+            --medium-grey: #666;
+            --light-grey: #f4f4f4;
+            --white: #fff;
+            --accent-red: #DA4167;
+            --text-color: #4a4a4a;
+            --border-grey: #ddd;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-grey);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--dark-grey);
+            margin-top: 0;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            font-weight: 700;
+            line-height: 1.1;
+            color: var(--white);
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            font-size: 2.2em;
+            font-weight: 600;
+            margin-bottom: 1em;
+            color: var(--primary-green);
+        }
+
+        h3 {
+            font-size: 1.5em;
+            font-weight: 600;
+            color: var(--dark-grey);
+        }
+
+        p {
+            margin-bottom: 1em;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header / Hero Section */
+        .hero-section {
+            position: relative;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.0)); /* Dark overlay for text */
+            color: var(--white);
+            padding: 100px 0;
+            text-align: center;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 450px; /* Minimum height for hero */
+        }
+
+        .hero-bg-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            z-index: -1; /* Behind content */
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 700px;
+            padding: 20px;
+            background-color: rgba(0,0,0,0.3); /* Slight background for text */
+            border-radius: 8px;
+        }
+
+        .hero-content p {
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-red);
+            color: var(--white);
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1em;
+            transition: background-color 0.3s ease;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background-color: #c4325a;
+        }
+
+        .status-checks {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .status-item {
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+
+        .status-item i {
+            color: var(--light-green);
+            margin-right: 8px;
+            font-size: 1.2em;
+        }
+
+        /* Why Holiday Reset Section */
+        .why-reset-section {
+            background-color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .why-reset-section h2 {
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .why-reset-section p {
+            font-size: 1.1em;
+            color: var(--medium-grey);
+            margin-bottom: 40px;
+        }
+
+        .service-cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .service-card {
+            background-color: var(--light-grey);
+            border-radius: 8px;
+            padding: 25px;
+            width: 280px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            text-align: left;
+            transition: transform 0.2s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .service-card i {
+            font-size: 2.5em;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+            display: block;
+            text-align: center;
+        }
+
+        .service-card h3 {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .service-card p {
+            font-size: 0.9em;
+            color: var(--medium-grey);
+            text-align: center;
+            margin-bottom: 0;
+        }
+
+        /* Tiers & Pricing */
+        .tiers-pricing {
+            background-color: #e7dede/*var(--light-grey)*/;
+            padding: 50px 0;
+            text-align: center;
+            font-size: 0.9em;
+            color: var(--medium-grey);
+        }
+
+        /* Transformation Section */
+        .transformation-section {
+            background-color: var(--white);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .transformation-section h2 {
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+
+        .transformation-section p.subtitle {
+            font-size: 1.1em;
+            color: var(--medium-grey);
+            margin-bottom: 40px;
+        }
+
+        .image-comparison {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        .comparison-item {
+            position: relative;
+            width: 450px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .comparison-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .comparison-label {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: var(--accent-red);
+            color: var(--white);
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: 700;
+            font-size: 0.9em;
+        }
+
+        /* Why Choose Our Holiday Reset Bundle Section */
+        .why-choose-us-bundle {
+            background-color: var(--light-grey);
+            padding: 80px 0;
+        }
+
+        .why-choose-us-bundle .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .why-left-content {
+            flex: 2;
+            min-width: 450px;
+        }
+
+        .why-left-content h2 {
+            color: var(--primary-green);
+            margin-bottom: 30px;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            gap: 15px;
+        }
+
+        .feature-icon {
+            font-size: 1.8em;
+            color: var(--secondary-green);
+            line-height: 1;
+        }
+
+        .feature-text h3 {
+            font-size: 1.25em;
+            color: var(--dark-grey);
+            margin-bottom: 5px;
+        }
+
+        .feature-text p {
+            font-size: 0.95em;
+            color: var(--medium-grey);
+        }
+
+        .why-right-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .why-right-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        /* Get Your Instant Quote */
+        .quote-section {
+            background-color: var(--secondary-green);
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .quote-section h2 {
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .quote-form {
+            background-color: rgba(255,255,255,0.9);
+            border-radius: 8px;
+            padding: 30px;
+            max-width: 700px;
+            margin: 0 auto;
+            color: var(--dark-grey);
+        }
+
+        .quote-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .quote-table th, .quote-table td {
+            padding: 12px;
+            border-bottom: 1px solid var(--border-grey);
+        }
+
+        .quote-table th {
+            background-color: var(--f4f4f4);
+            font-weight: 600;
+            color: var(--primary-green);
+        }
+
+        .quote-table td {
+            font-size: 0.95em;
+        }
+
+        .quote-table td:first-child {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .quote-table td i {
+            color: var(--primary-green);
+            font-size: 1.1em;
+        }
+
+        .quote-table .total-price {
+            font-weight: 700;
+            color: var(--primary-green);
+        }
+
+        .quote-form .btn {
+            background-color: var(--primary-green);
+            margin-top: 20px;
+            padding: 15px 40px;
+            font-size: 1.1em;
+        }
+
+        .quote-form .btn:hover {
+            background-color: #2a5032;
+        }
+
+        .quote-disclaimer {
+            font-size: 0.85em;
+            color: var(--medium-grey);
+            margin-top: 20px;
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            background-color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .testimonials-section h2 {
+            margin-bottom: 40px;
+            font-size: 1.8em;
+        }
+
+        .testimonial-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background-color: var(--light-grey);
+            border-radius: 8px;
+            padding: 25px;
+            width: 300px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            text-align: left;
+        }
+
+        .testimonial-card .stars {
+            color: gold;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            font-size: 0.95em;
+            color: var(--dark-grey);
+            margin-bottom: 15px;
+        }
+
+        .testimonial-card .author {
+            font-weight: 600;
+            color: var(--primary-green);
+            font-size: 0.9em;
+        }
+
+        /* Partner Section */
+        .partner-section {
+            background-color: var(--light-grey);
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.95em;
+            color: var(--medium-grey);
+        }
+        .partner-section h3 {
+            color: var(--medium-grey);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        .partner-logo {
+            margin: 0 15px;
+            height: 40px; /* Adjust as needed */
+            vertical-align: middle;
+        }
+
+        /* Ready to Reset Your Space CTA */
+        .ready-to-reset-your-space-cta {
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .ready-to-reset-your-space-cta h2 {
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .ready-to-reset-your-space-cta p {
+            font-size: 1.1em;
+            max-width: 700px;
+            margin: 0 auto 40px auto;
+        }
+
+        .pricing-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .price-item {
+            background-color: rgba(255,255,255,0.15);
+            border-radius: 10px;
+            padding: 20px 30px;
+            width: 200px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .price-item h3 {
+            font-size: 2.2em;
+            color: var(--white);
+            margin-bottom: 5px;
+        }
+        .price-item h3 span {
+            font-size: 0.6em;
+            vertical-align: super;
+        }
+
+        .price-item p {
+            font-size: 0.95em;
+            color: rgba(255,255,255,0.8);
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
+        .ready-to-reset-your-space-cta .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn-secondary {
+            background-color: var(--light-green);
+            color: var(--primary-green);
+        }
+
+        .btn-secondary:hover {
+            background-color: #9cd14a;
+        }
+
+        .btn-phone {
+            background-color: var(--white);
+            color: var(--primary-green);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-phone:hover {
+            background-color: var(--light-grey);
+            color: var(--primary-green);
+        }
+
+        .limited-offer {
+            font-size: 0.9em;
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--dark-grey);
+            color: var(--white);
+            padding: 40px 0;
+            font-size: 0.9em;
+            text-align: center;
+        }
+
+        .footer-info {
+            margin-bottom: 20px;
+        }
+
+        .footer-info span {
+            margin: 0 10px;
+            display: inline-block;
+        }
+
+        .footer-info a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-info a:hover {
+            color: var(--light-green);
+        }
+
+        .footer p {
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 0;
+        }
+
+        .footer-address {
+            margin-top: 15px;
+            font-size: 0.8em;
+            color: rgba(255,255,255,0.6);
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.2em;
+            }
+            .hero-section {
+                padding: 80px 0;
+            }
+            .service-cards, .testimonial-grid, .image-comparison, .pricing-grid, .why-choose-us-bundle .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .service-card, .testimonial-card, .comparison-item, .price-item, .why-left-content, .why-right-image {
+                width: 90%;
+                max-width: 400px;
+                margin-bottom: 20px;
+            }
+            .why-left-content, .why-right-image {
+                min-width: unset;
+            }
+            .quote-form {
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            h2 {
+                font-size: 1.6em;
+            }
+            .hero-content p {
+                font-size: 1em;
+            }
+            .status-checks {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .btn {
+                padding: 10px 20px;
+                font-size: 0.9em;
+            }
+            .quote-table th, .quote-table td {
+                padding: 8px;
+                font-size: 0.85em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-section {
+                padding: 60px 0;
+            }
+            .hero-content {
+                padding: 15px;
+            }
+            .hero-content h1 {
+                font-size: 1.5em;
+            }
+            .hero-content p {
+                font-size: 0.9em;
+            }
+            .btn {
+                width: 100%;
+                max-width: 250px;
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .footer-info span {
+                display: block;
+                margin-bottom: 5px;
+            }
+            .contact-buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero-section">
+        <img src="https://i.postimg.cc/65kjDXKg/backgroundimage.png?width=1200&height=600&seed=200" alt="Organized and festive living room with family" class="hero-bg-image">
+        <div class="hero-content container">
+            <h1>Reset Your Holidays: Haul Away the Clutter Before It Buries You!</h1>
+            <p>Your local, professional, eco-friendly decluttering service for Town families. From garage clear-outs to eco-friendly disposal – we handle it all.</p>
+            <p><em>Limited Availability – Book by November 15th</em></p>
+            <a href="#quote-section" class="btn">Book Free 15-Min Consult</a>
+            <div class="status-checks">
+                <div class="status-item"><i class="fas fa-check-circle"></i> Fully Insured</div>
+                <div class="status-item"><i class="fas fa-check-circle"></i> Eco-Conscious</div>
+                <div class="status-item"><i class="fas fa-check-circle"></i> Moving Fast!</div>
+            </div>
+        </div>
+    </header>
+
+    <section class="why-reset-section">
+        <div class="container">
+            <h2>Why the Holiday Reset? Post-Party Piles? We've Got the Plan.</h2>
+            <p>Tackle seasonal chaos with our all-in-one bundle – tailored to your space and schedule.</p>
+            <div class="service-cards">
+                <div class="service-card">
+                    <i class="fas fa-truck-loading"></i>
+                    <h3>Clear & Haul</h3>
+                    <p>Remove those forgotten boxes and small furniture—never fear for different pickups.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-box-open"></i>
+                    <h3>Pack Smart</h3>
+                    <p>From bins, protective wrap, and conceivable sorting—we keep what matters.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-recycle"></i>
+                    <h3>Eco-Disposal</h3>
+                    <p>Haul to Goodwill, Havana's, or Hometown Bees or Seneca Park. Zero-waste & foot-pound impact.</p>
+                </div>
+            </div>
+            <p class="tiers-pricing">
+                Tiers form small ($200 to $500), ($500-$1500) – customized after your free consult.
+            </p>
+        </div>
+    </section>
+
+    <section class="transformation-section">
+        <div class="container">
+            <h2>See the Magic of Transformation</h2>
+            <p class="subtitle">Real results from our Holiday Reset Bundle service.</p>
+            <div class="image-comparison">
+                <div class="comparison-item">
+                    <img src="https://i.postimg.cc/hjpZK6L5/before.png?width=450&height=300&seed=124" alt="Before decluttering">
+                    <span class="comparison-label">BEFORE</span>
+                </div>
+                <div class="comparison-item">
+                    <img src="https://i.postimg.cc/BvtBxbH6/after.png?width=450&height=300&seed=125" alt="After decluttering">
+                    <!-- <img src="https://image.pollinations.ai/prompt/perfectly%20organized,clean,cozy,living%20room,after%20decluttering,subtle%20holiday%20decor,minimalist%20storage%20solutions,warm%20lighting?width=450&height=300&seed=125" alt="After decluttering"> -->
+                    <span class="comparison-label">AFTER</span>
+                </div>
+            </div>
+            <p style="font-style: italic; font-size: 1.3em; max-width: 900px; margin: 0 auto 50px auto; color: var(--dark-grey);">
+                "The team transformed our chaotic living room into a functional, beautiful space in just one day. I can finally enjoy the holidays!"
+                <br><span style="font-weight: 600; color: var(--primary-green); font-size: 0.9em;">- Sarah M., Town Resident</span>
+            </p>
+        </div>
+    </section>
+
+    <section class="why-choose-us-bundle">
+        <div class="container">
+            <div class="why-left-content">
+                <h2>Why Choose Our Holiday Reset Bundle?</h2>
+                <ul class="feature-list">
+                    <li class="feature-item">
+                        <span class="feature-icon"><i class="fas fa-star"></i></span>
+                        <div class="feature-text">
+                            <h3>Complete Holiday De-Stress</h3>
+                            <p>We handle every step – from decluttering and packing to eco-friendly disposal – so you don't have to lift a finger.</p>
+                        </div>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon"><i class="fas fa-shield-alt"></i></span>
+                        <div class="feature-text">
+                            <h3>Fully Licensed & Insured</h3>
+                            <p>Peace of mind with comprehensive insurance coverage and a team of trusted professionals.</p>
+                        </div>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon"><i class="fas fa-map-marker-alt"></i></span>
+                        <div class="feature-text">
+                            <h3>Local Town Experts</h3>
+                            <p>Serving our community for years, we understand local disposal options and needs precisely.</p>
+                        </div>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon"><i class="fas fa-leaf"></i></span>
+                        <div class="feature-text">
+                            <h3>Eco-Friendly Approach</h3>
+                            <p>We prioritize sustainable practices, ensuring items are donated or recycled whenever possible.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="why-right-image">
+                <img src="https://image.pollinations.ai/prompt/professional,friendly%20organizers,helping%20a%20family,unpack%20or%20organize%20holiday%20decorations,inside%20a%20clean%20home,warm%20lighting?width=500&height=400&seed=126" alt="Professional organizers helping family">
+                <p style="font-size: 0.9em; color: var(--medium-grey); margin-top: 15px;"><em>Our team ensures a smooth and efficient process.</em></p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="quote-section" class="quote-section">
+        <div class="container">
+            <h2>Get Your Instant Quote – No Obligation!</h2>
+            <div class="quote-form">
+                <table class="quote-table">
+                    <thead>
+                        <tr>
+                            <th>Item Needed:</th>
+                            <th>Description</th>
+                            <th>Total Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fas fa-check-square"></i> Select Tier: Small</td>
+                            <td>(Single room decluttering)</td>
+                            <td>$390 <span style="font-size:0.8em;color:var(--medium-grey);">(crypt and declutter)</span></td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-check-square"></i> Vehicle Needed</td>
+                            <td>(Small pick-up truck)</td>
+                            <td>$350 <span style="font-size:0.8em;color:var(--medium-grey);">(load, and haul)</span></td>
+                        </tr>
+                        <tr>
+                            <td><i class="far fa-square"></i> Extra Services</td>
+                            <td>(Deep clean, furniture assembly)</td>
+                            <td>$150 <span style="font-size:0.8em;color:var(--medium-grey);">(each)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button class="btn">Generate Quote</button>
+                <p class="quote-disclaimer">Questions? Our consult refines fees to for accuracy. <a href="#" style="color:var(--primary-green);text-decoration:none;font-weight:600;">Link to Fee Calulator to Prepak!</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="container">
+            <h2>What From Indliet or Neighbors Are Saying</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Parents' bedroom saved our holidays! —Game-changer, so good for the holidays!"</p>
+                    <p class="author">- Sarah T.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Loved the consultation, to follow-up, and all for convenience."</p>
+                    <p class="author">- Jessica H.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Loved your convenience—united bay from our realtor!"</p>
+                    <p class="author">- Mike B.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partner-section">
+        <div class="container">
+            <h3>Proud Partners: [State] Foodshare & United Way Holiday Drive</h3>
+            <p>
+                <a href="#" style="color: var(--medium-grey); text-decoration: none; display: inline-block; margin-top: 10px;">
+                    <i class="fas fa-chevron-left"></i> Before/After Holiday Clutter to Calm <i class="fas fa-chevron-right"></i>
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <section class="ready-to-reset-your-space-cta">
+        <div class="container">
+            <h2>Ready to Reset Your Space?</h2>
+            <p>Don't let holiday clutter take over your home. Book your free consultation today!</p>
+            <div class="pricing-grid">
+                <div class="price-item">
+                    <h3><span>Starting at </span>$499+</h3>
+                    <p>Holiday Reset Bundle</p>
+                </div>
+                <div class="price-item">
+                    <h3>48<span>hrs</span></h3>
+                    <p>Typical Completion Time</p>
+                </div>
+                <div class="price-item">
+                    <h3>100<span>%</span></h3>
+                    <p>Satisfaction Guarantee</p>
+                </div>
+            </div>
+            <div class="contact-buttons">
+                <a href="#quote-section" class="btn btn-secondary">Book Free Consultation</a>
+                <a href="tel:5551234567" class="btn btn-phone">📞 Call (555) 123-4567</a>
+            </div>
+            <p class="limited-offer"><em>Limited spots available. Book now!</em></p>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-info">
+                <span>[Business Name] Moving & Clear-Outs</span> |
+                <span>[Towns]</span> |
+                <span>[phone number]</span> |
+                <span>[email]</span> |
+                <span>[Serving County]</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> Warehouse Location</p>
+            <div class="footer-address">
+                &copy; 2025 Holiday Reset Services. All rights reserved By Zannatul.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
