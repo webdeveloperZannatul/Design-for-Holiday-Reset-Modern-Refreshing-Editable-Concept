@@ -1,0 +1,2 @@
+# Design-for-Holiday-Reset-Modern-Refreshing-Editable-Concept
+I’ve designed a professional Canva mockup for the “Holiday Reset” campaign, combining the power of Adobe Creative Cloud, Photoshop, Illustrator, and Canva to deliver a clean, modern, and versatile visual identity. This concept is crafted to help brands promote holiday wellness,  or seasonal offers through high-impact visuals and user-friendly
